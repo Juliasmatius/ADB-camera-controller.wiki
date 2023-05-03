@@ -1,13 +1,31 @@
 Welcome to the ADB camera controller wiki!
 
+# Wording
+
+Device = Phone or tablet
+
+Computer = computer running the script
+
 # Table of content
+
+[How to run](https://github.com/Juliasmatius/ADB-camera-controller/wiki/#HOW-TO-RUN)
+
 ["activity_camera_name" and "activity_video_camera_name"](https://github.com/Juliasmatius/ADB-camera-controller/wiki#activity_camera_name--activity_video_camera_name)
 
 [Wireless control](https://github.com/Juliasmatius/ADB-camera-controller/wiki/#making-it-remote)
 
+
+
 This is what the config looks like
 
 ![image 1](https://user-images.githubusercontent.com/80146546/235950131-4b822d27-057b-4858-935a-222e47c35f61.png)
+
+# HOW TO RUN
+0. Make sure you have developer mode and usb debugging enabled on your device. [Quick guide here](https://www.microfocus.com/documentation/silk-test/210/en/silktestworkbench-help-en/GUID-BE1EA2BA-EFF2-4B2D-8F09-4BEE0947DFB2.html)
+1. Set up config
+2. Plug your device into your computer with a usb cable
+3. Allow usb debugging on your device
+4. Open .runme.py
 
 ## activity_camera_name & activity_video_camera_name
 
