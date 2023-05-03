@@ -2,9 +2,9 @@ Welcome to the ADB camera controller wiki!
 
 # Wording
 
-Device = Phone or tablet
+### Device = Phone or tablet
 
-Computer = computer running the script
+### Computer = computer running the script
 
 # Table of content
 
