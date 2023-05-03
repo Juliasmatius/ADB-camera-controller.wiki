@@ -1,6 +1,6 @@
 Welcome to the ADB camera controller wiki!
 
-### Table of content
+# Table of content
 ["activity_camera_name" and "activity_video_camera_name"](https://github.com/Juliasmatius/ADB-camera-controller/wiki#activity_camera_name--activity_video_camera_name)
 
 [Wireless control](https://github.com/Juliasmatius/ADB-camera-controller/wiki/#making-it-remote)
@@ -33,5 +33,5 @@ Remember to add the dot before part 2 and 3 if the is one.
 
 
 
-# Making it remote
+## Making it remote
 Wiki WIP
