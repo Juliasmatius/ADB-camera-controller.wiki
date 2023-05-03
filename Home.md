@@ -29,7 +29,7 @@ This is what the config looks like
 
 
 # Configuration
-
+Setting settings starts here
 
 ## activity_camera_name & activity_video_camera_name
 
