@@ -27,6 +27,10 @@ This is what the config looks like
 3. Allow usb debugging on your device
 4. Open .runme.py
 
+
+# Configuration
+
+
 ## activity_camera_name & activity_video_camera_name
 
 1. Install the [Activity launcher app](https://play.google.com/store/apps/details?id=de.szalkowski.activitylauncher)
